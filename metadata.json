@@ -1,0 +1,8 @@
+{
+  "name": "Embart",
+  "description": "High-performance Emby client using Electron and native libmpv embedding for 4K HDR playback and hardware acceleration.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
